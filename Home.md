@@ -1,1 +1,1 @@
-Welcome to the Desktop-Application wiki! Welocmmmmmmm
+Welcome to the Desktop-Application wiki!
